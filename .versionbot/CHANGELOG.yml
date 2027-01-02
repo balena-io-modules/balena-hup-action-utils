@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update dependency rimraf to v6.1.7
+      hash: b3e8bba5f0f89ac93453837867421efd223acd4c
+      body: |
+        Update rimraf from 6.1.6 to 6.1.7
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 7.0.44
+  title: ""
+  date: 2027-01-02T01:00:42.125Z
+- commits:
     - subject: Update dependency rimraf to v6.1.6
       hash: 37babc856d8da9f8ecc266c83bc3e09cb7af84f4
       body: |
